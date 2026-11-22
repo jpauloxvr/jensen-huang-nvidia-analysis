@@ -15,13 +15,15 @@ Os resultados descrevem uma relação observada neste período, não causa.
    - `coleta_noticias.ipynb`
 
    Cada um termina com um teste de junção que usa as tabelas dos outros, se já existirem.
+4. Depois dos três de coleta, rode `analise.ipynb`. Antes, confira no início dele o `DATA_EVENTO` (pregão da 1ª reportagem): se a 1ª manchete achada automaticamente não for a 1ª reportagem, o notebook avisa e você fixa a data à mão.
 
 ## Estrutura
 
 ```
 data/raw/        dados brutos das fontes (versionados) e caches (não versionados)
 data/processed/  tabelas limpas e agregadas, prontas para a análise
-notebooks/       coleta, limpeza e validação de cada fonte
+notebooks/       coleta, limpeza e validação de cada fonte, e a análise (analise.ipynb)
+reports/         figuras (PNG) e tabelas de resultados (CSV) geradas pela análise
 ```
 
 | Fonte | Bruto (`data/raw`) | Processado (`data/processed`) |
@@ -30,7 +32,15 @@ notebooks/       coleta, limpeza e validação de cada fonte
 | Ações | `acoes_bruto_nvda.csv`, `acoes_bruto_qqq.csv` | `acoes_nvidia.csv`, `acoes_modelo_mercado.json` |
 | Notícias | `noticias_rss_bruto.csv` | `noticias_limpas.csv`, `noticias_diario*.csv` |
 
+Figuras em `reports/figures/` e tabelas em `reports/tables/`.
+
 Os arquivos `*_pregao*.csv` usam `data_pregao` como chave comum. Os arquivos `*_caso.csv` têm só o conteúdo marcado como `sobre_o_caso`.
+
+## Perguntas de pesquisa
+
+1. A publicação da primeira reportagem sobre as alegações foi seguida por aumento na cobertura, na repercussão no YouTube e em mudanças nas ações da NVIDIA? (gráficos de linha, barras e boxplot)
+2. A atenção do público e da imprensa acompanha os movimentos da ação? (heatmap e dispersão, com defasagens e teste de permutação)
+3. Notícias com a bolsa fechada geram gaps de abertura maiores? (barras, boxplot, histograma e dispersão)
 
 ## Regras comuns às três bases
 
