@@ -1,0 +1,33 @@
+bloco,atencao,acao,lag,n,rho,p_permutacao
+Níveis,Notícias do caso,|retorno anormal|,-1,22,0.06715388959780189,0.7643235676432357
+Níveis,Notícias do caso,|retorno anormal|,0,22,0.09011248433209311,0.6895310468953104
+Níveis,Notícias do caso,|retorno anormal|,1,21,-0.1415586663637501,0.5455454454554545
+Níveis,Notícias do caso,|retorno anormal|,2,20,0.0614581456740462,0.7918208179182081
+Níveis,Notícias do caso,volume,-1,22,0.6267696362461509,0.0022997700229977
+Níveis,Notícias do caso,volume,0,22,0.7461543288644652,0.00029997000299970003
+Níveis,Notícias do caso,volume,1,21,0.7011784408671734,0.0008999100089991
+Níveis,Notícias do caso,volume,2,20,0.5777065693360341,0.008899110088991101
+Níveis,Views dos vídeos do caso,|retorno anormal|,-1,22,0.13943279426436186,0.5400459954004599
+Níveis,Views dos vídeos do caso,|retorno anormal|,0,22,0.1566467194821843,0.4871512848715128
+Níveis,Views dos vídeos do caso,|retorno anormal|,1,21,-0.12171399350901879,0.6055394460553944
+Níveis,Views dos vídeos do caso,|retorno anormal|,2,20,-0.010755175492958085,0.9678032196780322
+Níveis,Views dos vídeos do caso,volume,-1,22,0.7740528372947495,0.00019998000199980003
+Níveis,Views dos vídeos do caso,volume,0,22,0.8635652484274261,9.999000099990002e-05
+Níveis,Views dos vídeos do caso,volume,1,21,0.7805571322860986,9.999000099990002e-05
+Níveis,Views dos vídeos do caso,volume,2,20,0.6852583242656152,0.0016998300169983002
+Variações,Notícias do caso,|retorno anormal|,-1,21,-0.359958097785276,0.10988901109889011
+Variações,Notícias do caso,|retorno anormal|,0,21,0.35733066641458056,0.11248875112488751
+Variações,Notícias do caso,|retorno anormal|,1,20,-0.28345376843901626,0.22187781221877811
+Variações,Notícias do caso,|retorno anormal|,2,19,0.10424429511975933,0.6747325267473253
+Variações,Notícias do caso,volume,-1,21,-0.2325276763065469,0.30856914308569144
+Variações,Notícias do caso,volume,0,21,0.29755660273125917,0.19388061193880612
+Variações,Notícias do caso,volume,1,20,0.07619724958038071,0.7374262573742626
+Variações,Notícias do caso,volume,2,19,-0.5345861288192786,0.022397760223977603
+Variações,Views dos vídeos do caso,|retorno anormal|,-1,21,-0.02758802939230217,0.9073092690730927
+Variações,Views dos vídeos do caso,|retorno anormal|,0,21,0.18786134300472432,0.40755924407559246
+Variações,Views dos vídeos do caso,|retorno anormal|,1,20,-0.4998539572472975,0.028397160283971604
+Variações,Views dos vídeos do caso,|retorno anormal|,2,19,-0.05969545105148611,0.8036196380361964
+Variações,Views dos vídeos do caso,volume,-1,21,-0.04860748035786573,0.8347165283471653
+Variações,Views dos vídeos do caso,volume,0,21,0.4486339065462472,0.041695830416958304
+Variações,Views dos vídeos do caso,volume,1,20,-0.30478899832152284,0.19058094190580943
+Variações,Views dos vídeos do caso,volume,2,19,-0.0374210290173495,0.8774122587741225

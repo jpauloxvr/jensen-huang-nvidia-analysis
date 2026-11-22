@@ -1,0 +1,4 @@
+comparacao,n_base,n_grupo,mediana_base,mediana_grupo,diferenca,p_permutacao
+|gap|: mais notícias com bolsa fechada × demais,17,5,2.0742,2.3519,0.2777000000000003,0.5288471152884712
+gap (com sinal): mais notícias com bolsa fechada × demais,17,5,-0.4736,0.4867,0.9603,1.0
+|gap|: segundas-feiras × demais dias,18,4,2.12735,1.88205,-0.24529999999999985,0.7320574162679426
